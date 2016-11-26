@@ -31,4 +31,4 @@ The point of this process is to keep the nozzle from skimming the part during pr
 
 * Turn down the extrusion
 
-Calibrating the amount of extrusion is important for every filament, but it is compulsive for PETG. See [[Extrusion calibrarion]] for more.
+Calibrating the amount of extrusion is important for every filament, but it is compulsive for PETG. See [[Extrusion calibration]] for more.
