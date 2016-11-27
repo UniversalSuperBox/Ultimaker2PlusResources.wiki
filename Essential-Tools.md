@@ -1,6 +1,6 @@
 You'll need some tools to make your printer the best it can be. 
 
-* [Feeler gauge](https://amazon.com/uxcell-Metric-Thickness-Feeler-0-02-1-00mm/dp/B0052IRYVS/]
+* [Feeler gauge](https://amazon.com/uxcell-Metric-Thickness-Feeler-0-02-1-00mm/dp/B0052IRYVS/)
 
 A feeler gauge has a bunch of pieces of metal on it that are of a certain thickness. They're perfect for leveling a 3D printer bed. The linked set won't be perfectly accurate, but it'll do. It has a 1mm gauge so you can be sure that the bed is at 1mm when it asks for it to be.
 
