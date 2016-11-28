@@ -7,7 +7,7 @@ Before attempting this procedure, set your Z offset, as described in [[PETG Over
 
 It's important to calibrate the amount of filament that comes out of the end of the nozzle. You need to ensure that the lines that you're drawing are about the same size as your nozzle. A 0.4mm nozzle should draw lines that are around 0.4mm thick (Probably a little thicker), but you can often see lines that are 0.6mm or more! This is called *over-extrusion*
 
-Over-extrusion bad, for several reasons
+Over-extrusion is bad, for several reasons
 
 * Filaments like PETG do not like to smash into themselves, and will instead create huge blobs on the nozzle that are later deposited on the print
 * Small details will be printed too wide and won't come out correctly
