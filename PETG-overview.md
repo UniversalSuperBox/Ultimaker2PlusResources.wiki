@@ -21,13 +21,28 @@ This is according to rigid.ink (linked above) and [airwolf3d](http://airwolf3d.c
 
 My experience with this filament echoes many others': it makes a lot of blobs and strings. There are a couple of ways to fix this, you should do both:
 
-* Level the heated bed REALLY WELL
+* Level your bed
 
-This process is the same as changing the Z offset in your slicer. If you are happy with your bed leveling, you can do this instead. In Slic3r, this option is located in Printer Settings -> General -> Size and Coordinates. Increment it by 0.02 until you get results that you're happy with. Cura does not have this option. So, if you're using Cura, read on.
+This goes for any filament, but it's really important for PETG. Consider using a feeler gauge. You can find one in [[Essential Tools]]
 
-The bed must be leveled perfectly for PETG, and might need to be set a bit higher than the 1mm that the machine recommends during the leveling process. Try getting the bed to 1mm during the first step of the leveling, then move it away from the hotend by a click or two. Take note of how many clicks you move away, as you'll probably need to revisit this later. Consider using a feeler gauge to help you level the bed, found on [[Essential Tools]]. More on bed leveling can be found in [[Bed Leveling]]
+* Set your Z offset
 
-The point of this process is to keep the nozzle from skimming the part during printing. PETG does not like to be smashed (unlike PLA) and will instead build up on the nozzle.
+The Z offset raises (or lowers) the print head relative to the bed before beginning the printing process. You use it to ensure that a height of 0.25mm in your file is *actually* 0.25mm in physical space. The point of this process is to keep the nozzle from skimming the part during printing. PETG does not like to be smashed (unlike PLA) and will instead build up on the nozzle.
+
+In Slic3r, Z offset is located in Printer Settings -> General -> Size and Coordinates. Increment it by 0.02 until you get results that you're happy with. Cura does not have this option. So, if you're using Cura, read on.
+
+Z offset basically just moves the bed a little bit and then sets the new location as Z=0. So we'll do this manually using the start.gcode on our printer.
+
+In Cura, select the Start/End-GCode tab and ensure that `start.gcode` is selected in the list that appears near the top. The text that you see below that begins with `;Sliced at: {day} {date} {time}` is the GCODE that will be added to the beginning of any file that you slice.
+
+Locate the line, `G28 Z0`. After that line, add the following two lines:
+
+```
+G1 Z0.01 F{travel_speed} ;Our Z offset
+G92 Z0 ;set this location as zero
+```
+
+Then try to print. You'll need to revisit the `Z` value, increment it by 0.01 until you get an acceptably small number of blobs in your print without terrible adhesion.
 
 * Turn down the extrusion
 
